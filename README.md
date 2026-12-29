@@ -2,6 +2,8 @@
 
 A Flutter app that reads a battery pack over a binary Bluetooth Low Energy protocol and shows it live: charge, power, temperature, alarms and every cell.
 
+**[Try the live demo](https://momagdy75.github.io/volt-view/)** in your browser. Nothing to install.
+
 <img src="docs/dashboard.png" width="300" alt="VoltView showing 71 percent charge, a power chart and sixteen cell voltages">
 
 There is no battery to buy. The app ships with a simulated 16-cell pack that behaves like the real thing, including split and corrupted packets.
