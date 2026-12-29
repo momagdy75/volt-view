@@ -151,7 +151,9 @@ class _Charge extends StatelessWidget {
             child: Row(children: [
               const Icon(Icons.warning_amber_rounded, color: Palette.alarm, size: 20),
               const SizedBox(width: 8),
-              Text(_describe(alarm), style: const TextStyle(color: Palette.alarm)),
+              Expanded(
+                child: Text(_describe(alarm), style: const TextStyle(color: Palette.alarm)),
+              ),
             ]),
           ),
       ],
